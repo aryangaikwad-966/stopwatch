@@ -22,6 +22,7 @@ body {
 
 #display {
   font-size: 3.5rem;
+  font-family: 'Courier New', monospace;
   font-weight: 600;
   margin-bottom: 1.5rem;
   color: #333;
@@ -84,3 +85,4 @@ body {
   font-size: 0.95rem;
   color: #255;
 }
+
