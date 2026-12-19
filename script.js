@@ -1,4 +1,4 @@
-let startTime = 0, elapsed = 0, timerInterval, lastLapTime = 0;
+let startTime = 0, elapsed = 0, timerInterval = null, lastLapTime = 0;
 
 const display = document.getElementById("display");
 const startBtn = document.getElementById("start");
@@ -49,3 +49,4 @@ lapBtn.onclick = () => {
   li.textContent = `Lap ${lapsList.children.length + 1}: ${format(lapTime)}`;
   lapsList.prepend(li);
 };
+
