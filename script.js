@@ -31,7 +31,7 @@ startBtn.onclick = () => {
 
 pauseBtn.onclick = () => {
   clearInterval(timerInterval);
-  startBtn.disabled = false; pauseBtn.disabled = true;
+  startBtn.disabled = false; pauseBtn.disabled = true; lapBtn.disabled = true;
 };
 
 resetBtn.onclick = () => {
