@@ -23,6 +23,7 @@ function updateDisplay() {
 }
 
 startBtn.onclick = () => {
+  clearInterval(timerInterval);
   startTime = Date.now() - elapsed;
   timerInterval = setInterval(updateDisplay, 10);
   startBtn.disabled = true; pauseBtn.disabled = false;
@@ -49,4 +50,3 @@ lapBtn.onclick = () => {
   li.textContent = `Lap ${lapsList.children.length + 1}: ${format(lapTime)}`;
   lapsList.prepend(li);
 };
-
